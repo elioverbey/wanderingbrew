@@ -1,0 +1,24 @@
+title: The Wandering Brew
+description: >-
+  A teardrop trailer mobile espresso bar for weddings, corporate events, and
+  private parties in Garner, Raleigh, Wake County, and the Triangle area of
+  North Carolina.
+url: "https://wanderingbrew.co"
+baseurl: ""
+
+email: elioverbey@gmail.com
+author: Sambar LLC
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+
+# SEO
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
