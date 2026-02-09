@@ -510,7 +510,7 @@
     border-color: var(--cream);
   }
 
-  .waitlist-note {
+  .waitlist p.waitlist-note {
     margin-top: 3rem;
     font-size: 0.75rem;
     color: rgba(212, 196, 168, 0.5);
