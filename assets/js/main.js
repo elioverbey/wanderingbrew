@@ -3,8 +3,20 @@ function handleSubmit() {
   const email = document.getElementById('emailInput').value;
 
   if (name && email) {
-    document.getElementById('waitlistForm').style.display = 'none';
-    document.getElementById('formSuccess').style.display = 'block';
+    fetch('https://formspree.io/f/mdalkdzq', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, email: email })
+    }).then(function (response) {
+      if (response.ok) {
+        document.getElementById('waitlistForm').style.display = 'none';
+        document.getElementById('formSuccess').style.display = 'block';
+      } else {
+        alert('Something went wrong. Please try again.');
+      }
+    }).catch(function () {
+      alert('Something went wrong. Please try again.');
+    });
   }
 }
 
